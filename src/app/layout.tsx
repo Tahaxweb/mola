@@ -6,6 +6,7 @@ import { Footer } from "@/components/Footer";
 import { CartProvider } from "@/components/CartProvider";
 import { CartDrawer } from "@/components/CartDrawer";
 import { ScrollProgress } from "@/components/ScrollProgress";
+import { CartFab } from "@/components/CartFab";
 
 const display = Instrument_Serif({ subsets: ["latin", "latin-ext"], variable: "--font-display", weight: "400", style: ["normal", "italic"] });
 const body = DM_Sans({ subsets: ["latin", "latin-ext"], variable: "--font-body" });
@@ -29,6 +30,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main>{children}</main>
           <Footer />
           <CartDrawer />
+          <CartFab />
         </CartProvider>
       </body>
     </html>

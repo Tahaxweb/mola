@@ -31,7 +31,7 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <Image className="hero-bg" src="/img/g/hero-mutfak.png" alt="" fill priority sizes="100vw" />
+        <video className="hero-bg" autoPlay muted loop playsInline preload="auto" poster="/video/hero-poster.jpg" aria-hidden="true"><source src="/video/hero.mp4" type="video/mp4" /></video>
         <div className="hero-shade" />
         <div className="wrap hero-copy">
           <h1 className="hero-words">{[["Bir", "yudumda"], ["dört", "kıta."]].map((line, li) => <span className="hl" key={li}>{line.map((w, i) => <span key={w}><span style={{ animationDelay: `${200 + (li * 2 + i) * 120}ms` }}>{w}</span>{" "}</span>)}</span>)}</h1>
