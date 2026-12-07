@@ -34,7 +34,8 @@ export default function Home() {
         <Image className="hero-bg" src="/img/g/hero-mutfak.png" alt="" fill priority sizes="100vw" />
         <div className="hero-shade" />
         <div className="wrap hero-copy">
-          <h1 className="words">{["Dünyanın", "en", "iyi", "kahveleri,", "bir", "mola", "uzağında."].map((w, i) => <span key={w}><span style={{ animationDelay: `${200 + i * 90}ms` }}>{w}</span>{" "}</span>)}</h1>
+          <h1 className="hero-words">{[["Bir", "yudumda"], ["dört", "kıta."]].map((line, li) => <span className="hl" key={li}>{line.map((w, i) => <span key={w}><span style={{ animationDelay: `${200 + (li * 2 + i) * 120}ms` }}>{w}</span>{" "}</span>)}</span>)}</h1>
+          <p className="hero-sub">Kolombiya’dan Kenya’ya, çiftçisi bilinen çekirdekler. Taze kavrulur, kapına gelir; sen sadece molanın tadını çıkar.</p>
           <Link href="#kahveler" className="btn lime">Şimdi İncele</Link>
         </div>
         <ul className="hero-stats wrap">
